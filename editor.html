@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Editor | Cyberpunk Environment</title>
+    <link rel="stylesheet" href="scripts/editor.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/",
+            "lil-gui": "https://unpkg.com/lil-gui@0.19.2/dist/lil-gui.esm.min.js"
+        }
+    }
+    </script>
+</head>
+<body>
+    <div id="loading-overlay">
+        <div class="loader-content">
+            <h1 class="loader-title">INITIALIZING CITY EDITOR</h1>
+            <div class="loader-bar-container">
+                <div id="loader-bar-fill"></div>
+            </div>
+            <div id="loader-text">FETCHING ASSETS... 0%</div>
+        </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="instructions">
+        [Left Click] Rotate &nbsp; | &nbsp; [Right Click] Pan &nbsp; | &nbsp; [Wheel] Zoom &nbsp; | &nbsp; [Q/W/E/R] Gizmo Mode &nbsp; | &nbsp; [Del] Remove
+    </div>
+
+    <script type="module" src="scripts/editor.js"></script>
+</body>
+</html>
